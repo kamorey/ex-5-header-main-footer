@@ -1,0 +1,42 @@
+html{background-color: rgb(177, 242, 167);}
+
+head,body{margin:0;padding: 0px;border: 5px;}
+
+.league-script-regular{font-family: "league script", cursive;font-weight: 900;font-style: oblique;}
+
+body,.uwm-maincontent{font-family: raleway, sans-serif;}
+h1{font-family: "league script", cursive;}
+.uwmhead{font-family: roboto;}
+
+
+.site-header{background-color: rgb(115, 210, 178); padding: 15px;}
+.homepage-links{background-color: rgb(206, 200, 255);}
+
+.viburnums-header {background-color: rgb(181, 209, 255);
+    padding: 15px;}
+
+.main-content-v{background-color: rgb(211, 168, 250);
+    padding: 15px;}    
+
+.footer-v
+{background-color: rgb(128, 143, 197);padding: 10px;margin-top: 20px; border: 0px}
+
+.vertical-line{border-left:2px solid rgb(255, 253, 253);
+    padding-left:10px;
+    padding-right:0px;
+    vertical-align:middle;}
+
+.uwmhead{background-color: rgb(32, 136, 51); 
+    color: white;
+    padding: 15px;margin: top 15px;}
+
+
+.uwm-maincontent{ background-color: rgb(41, 191, 86); color: rgb(0, 0, 188);
+    padding: 15px;margin-top:15px;}
+
+.uwmstuffattheend{background-color: rgb(70, 208, 113);color: rgb(255, 255, 255);
+padding: 15px;margin-top: 15px;font-family: raleway;}
+
+a:hover{color: rgb(255, 0, 251);}
+
+.backbutton{text-align: center;}
